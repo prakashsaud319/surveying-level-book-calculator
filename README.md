@@ -40,5 +40,5 @@ Levelling was core field work in both of my infrastructure placements — canal 
 
 Prakash Saud — architecture undergraduate with a technical civil engineering background; surveying, estimation/BOQ and site supervision experience from two infrastructure OJT placements.
 
-- Portfolio: https://prakash-saud-portfolio.vercel.app/
-- LinkedIn: https://linkedin.com/in/prakash-saud-93a282420
+- Portfolio: https://www.saudprakash.com.np/
+- LinkedIn: https://linkedin.com/in/prakashsaud
